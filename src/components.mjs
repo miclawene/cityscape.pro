@@ -6,7 +6,7 @@ export function translator(c, l) {
 }
 export function logo(c, l, {variant = 'regional', theme = 'light', preview = false} = {}) {
   const show = licenseAllowed(c, preview) && ['regional', 'legal'].includes(variant);
-  return `<span class="brand-lockup brand-${variant} theme-${theme}" data-logo-variant="${variant}"><img src="/assets/${theme === 'dark' ? 'logo-white.png' : 'logo.svg'}" alt="${esc(c.brandName)}" width="195" height="50">${show ? `<span class="brand-signature">${esc(c.practiceType.toUpperCase())} · ${esc(l.regionLabel.toUpperCase())}</span>` : ''}${variant === 'legal' ? `<span class="brand-entity">${esc(c.legalEntity)}</span>` : ''}</span>`;
+  return `<span class="brand-lockup brand-${variant} theme-${theme}" data-logo-variant="${variant}"><img src="/assets/light.svg" alt="${esc(c.brandName)}" width="296" height="78">${show ? `<span class="brand-signature">${esc(c.practiceType.toUpperCase())} · ${esc(l.regionLabel.toUpperCase())}</span>` : ''}${variant === 'legal' ? `<span class="brand-entity">${esc(c.legalEntity)}</span>` : ''}</span>`;
 }
 export function header(c, l, preview = false) {
   return `<header class="header"><a href="/" class="logo" aria-label="${esc(c.practiceName)} — ${l.nav.home}">${logo(c,l,{preview})}</a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">${l.nav.menu} <span aria-hidden="true">☰</span></button><nav id="navigation" aria-label="${l.nav.menu}"><a href="/#about">${l.nav.about}</a><a href="/#services">${l.nav.services}</a><a href="/#projects">${l.nav.projects}</a><a href="/#team">${l.nav.team}</a><a class="nav-contact" href="/#contact">${l.nav.contact}</a></nav></header>`;
