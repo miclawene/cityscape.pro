@@ -1,0 +1,109 @@
+{
+  "language": "en",
+  "regionLabel": "Russia",
+  "regionDisplay": "Russian Federation",
+  "title": "{practiceName} | Architecture, urbanism and design",
+  "description": "{practiceName} is an architecture and design practice combining urban planning, architecture, interiors and digital technologies within the global {brandName} brand.",
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "team": "Team",
+    "contact": "Discuss a project",
+    "menu": "Menu",
+    "home": "Home",
+    "top": "Back to top"
+  },
+  "aboutTitle": "Global principles.<br>Local practice.",
+  "about": [
+    "{practiceName} is an independent architecture and design practice operating within the global {brandName} brand.",
+    "We combine architecture, urban planning, urbanism, interior design and digital technologies, applying {brandName} methodology and standards with regard to the Russian market and applicable law.",
+    "Design activities are carried out by the Russian legal entity {legalEntity} under a licence agreement with the {brandName} rights holder."
+  ],
+  "unverifiedAbout": "Architecture, urban planning, interiors and digital technologies. Design and commercial activities are carried out by {legalEntity}.",
+  "footerLicense": "{practiceName} is an independent design practice operating in the Russian Federation, using the {brandName} brand under a licence agreement with its rights holder.",
+  "footerEntity": "Design and commercial activities are carried out by {legalEntity}.",
+  "legalTitle": "Legal information",
+  "brandTitle": "Brand use",
+  "detailsTitle": "Company details",
+  "privacyTitle": "Privacy policy",
+  "legalSections": [
+    {
+      "title": "Legal status",
+      "paragraphs": [
+        "{brandName} is an international architecture and urbanism brand encompassing standards, methodologies and principles for designing quality urban environments.",
+        "Design activities presented on {siteHost} are carried out by the independent legal entity {legalEntity}, which uses the {brandName} brand under a licence agreement with the rights holder.",
+        "{legalEntity} conducts its own business, enters into contracts with clients and is responsible for its obligations under the laws of the Russian Federation.",
+        "Use of the {brandName} brand does not in itself make organisations operating under this brand in other jurisdictions parties to contracts of {legalEntity} or liable for its obligations, except as required by law or relevant agreements."
+      ]
+    },
+    {
+      "title": "Intellectual property",
+      "paragraphs": [
+        "Rights in {brandName} trademarks, visual identity, methodological materials and other protected intellectual property belong to the respective rights holders.",
+        "Their use is limited to the rights granted."
+      ]
+    },
+    {
+      "title": "Application of standards",
+      "paragraphs": [
+        "The Russian practice applies {brandName} methodology and standards with regard to applicable Russian law.",
+        "{brandName} standards do not replace mandatory requirements applicable to design activities."
+      ]
+    }
+  ],
+  "licenseMeaning": "Licensed Practice identifies the right to use the brand. It does not denote a governmental licence to carry out design activities.",
+  "pendingLicense": "Brand-use details will be published after confirmation.",
+  "notPublished": "Not published",
+  "licenseExecuted": "Executed",
+  "preview": "Preview of licence identification. Not for public publication.",
+  "fields": {
+    "fullName": "Full legal name",
+    "inn": "Taxpayer ID (INN)",
+    "kpp": "KPP",
+    "ogrn": "State registration number (OGRN)",
+    "address": "Registered address",
+    "email": "Email",
+    "phone": "Contact telephone",
+    "sro": "Self-regulatory organisation membership",
+    "brandName": "Brand",
+    "practiceType": "Practice status",
+    "regionName": "Region",
+    "legalEntity": "Licensee",
+    "rightsHolder": "Rights holder",
+    "licenseType": "Licence type",
+    "licenseTerritory": "Licence territory",
+    "licenseRegistration": "Registration details",
+    "licenseStatus": "Licence agreement status",
+    "globalBrandUrl": "Global brand resource",
+    "licenseRegistryUrl": "Practice status verification"
+  },
+  "globalTitle": "Cityscape Global",
+  "regionalTitle": "Regional practice",
+  "globalDescription": "Brand, methodology and standards, research, intellectual property and the regional practice licensing system.",
+  "regionalDescription": "An independent design organisation. Brand methodology and standards, independent commercial activity and responsibility for its own contracts.",
+  "privacySections": [
+    {
+      "title": "Enquiries and contact information",
+      "paragraphs": [
+        "This website presents the design practice of {legalEntity}. Contact {legalEmail} regarding the use of contact information.",
+        "The project enquiry link opens your email application. An email is sent only when you choose to send it. You decide what information to include; a name and reply address are usually sufficient for an initial response.",
+        "Enquiry details are used to respond and discuss the project. Please do not include sensitive personal information or confidential documents in an initial email."
+      ]
+    },
+    {
+      "title": "Website operation",
+      "paragraphs": [
+        "The website has no submission forms, accounts, advertising trackers or embedded external maps. Project filters and navigation run in your browser without sending selections to the server.",
+        "The hosting server receives technical information needed to deliver pages, including IP address, request time and browser information. Technical log processing depends on the hosting infrastructure.",
+        "Fonts, images and scripts are served by this website. Downloading the brief template does not submit an enquiry."
+      ]
+    },
+    {
+      "title": "Data enquiries",
+      "paragraphs": [
+        "Send questions about information in correspondence, corrections or deletion to {legalEmail}. Include a reply address and describe your request so the organisation can consider it."
+      ]
+    }
+  ]
+}

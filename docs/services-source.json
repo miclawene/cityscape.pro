@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Horizon",
+    "title": {
+      "ru": "Территории и город",
+      "en": "Territories and cities"
+    },
+    "body": {
+      "ru": "Градостроительный анализ\nМастер-планы и сценарии развития\nТранспортные и пешеходные связи\nППТ и планирование территорий",
+      "en": "Urban analysis\nMasterplans and development scenarios\nTransport and pedestrian connections\nTerritory planning"
+    },
+    "outcome": {
+      "ru": "Результат: пространственная стратегия территории",
+      "en": "Output: a spatial strategy for the territory"
+    }
+  },
+  {
+    "id": "Origin",
+    "title": {
+      "ru": "Архитектура зданий",
+      "en": "Building architecture"
+    },
+    "body": {
+      "ru": "Архитектурные концепции\nОбъём, фасады и планировки\nПроектная и рабочая документация\nКоординация проектных решений",
+      "en": "Architectural concepts\nMassing, façades and layouts\nDesign and construction documentation\nDesign coordination"
+    },
+    "outcome": {
+      "ru": "Результат: архитектурное решение и документация",
+      "en": "Output: architectural design and documentation"
+    }
+  },
+  {
+    "id": "Inside",
+    "title": {
+      "ru": "Внутреннее пространство",
+      "en": "Interior spaces"
+    },
+    "body": {
+      "ru": "Сценарии использования и эргономика\nКонцепции общественных интерьеров\nМатериалы, свет и детали\nРабочие чертежи и спецификации",
+      "en": "Use scenarios and ergonomics\nPublic interior concepts\nMaterials, lighting and details\nConstruction drawings and specifications"
+    },
+    "outcome": {
+      "ru": "Результат: интерьер, проработанный до деталей",
+      "en": "Output: an interior developed through to detail"
+    }
+  },
+  {
+    "id": "Studio",
+    "title": {
+      "ru": "Цифровое представление",
+      "en": "Digital representation"
+    },
+    "body": {
+      "ru": "Низко- и высокополигональные модели\nМатериалы для городских согласований\nIFC и BIM в рамках задания\nВизуализации для презентаций и продаж",
+      "en": "Low-poly and high-poly models\nMaterials for urban approval\nIFC and BIM within the agreed scope\nVisuals for presentations and sales"
+    },
+    "outcome": {
+      "ru": "Результат: цифровая модель под конкретную задачу",
+      "en": "Output: a digital model for a defined purpose"
+    }
+  }
+]

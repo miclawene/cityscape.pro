@@ -1,0 +1,7 @@
+dist/
+dist-preview/
+node_modules/
+.vercel/
+.env*
+.DS_Store
+qa/

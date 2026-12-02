@@ -1,0 +1,65 @@
+{
+  "vis-43-1": {
+    "id": "vis-43-1",
+    "path": "assets/projects/vis-43-1.jpg",
+    "source": "vis.pdf",
+    "page": 43,
+    "note": "Residential visual portfolio. Object name and architectural authorship are not supplied; do not infer either from the image.",
+    "publication_rights": "unconfirmed",
+    "excluded_from_project_evidence": false
+  },
+  "gorskaya": {
+    "path": "assets/projects/gorskaya.jpg",
+    "source": "Презентационные материалы_общие_21.08_сжатое.pdf",
+    "page": 5,
+    "source_image": "Im2.jpg",
+    "publication_rights": "unconfirmed",
+    "id": "gorskaya",
+    "excluded_from_project_evidence": false
+  },
+  "parkent": {
+    "path": "assets/projects/parkent.jpg",
+    "source": "Презентационные материалы_общие_21.08_сжатое.pdf",
+    "page": 7,
+    "source_image": "Im0.jpg",
+    "publication_rights": "unconfirmed",
+    "id": "parkent",
+    "excluded_from_project_evidence": false
+  },
+  "izhevsk": {
+    "path": "assets/projects/izhevsk.jpg",
+    "source": "Portfolio_Cityscape_Airports_обновленная_верстка.pdf",
+    "page": 36,
+    "source_image": "Im0.jpg",
+    "publication_rights": "unconfirmed",
+    "id": "izhevsk",
+    "excluded_from_project_evidence": false
+  },
+  "odintsovo": {
+    "path": "assets/projects/odintsovo.jpg",
+    "source": "PFL interior_25.02.pdf",
+    "page": 219,
+    "source_image": "Im0.jpg",
+    "publication_rights": "unconfirmed",
+    "id": "odintsovo",
+    "excluded_from_project_evidence": false
+  },
+  "kazan-inside": {
+    "path": "assets/projects/kazan-inside.jpg",
+    "source": "Portfolio_Cityscape_Airports_обновленная_верстка.pdf",
+    "page": 53,
+    "source_image": "Im0.jpg",
+    "publication_rights": "unconfirmed",
+    "id": "kazan-inside",
+    "excluded_from_project_evidence": false
+  },
+  "norilsk": {
+    "path": "assets/projects/norilsk.jpg",
+    "source": "PFL interior_25.02.pdf",
+    "page": 244,
+    "source_image": "Im0.jpg",
+    "publication_rights": "unconfirmed",
+    "id": "norilsk",
+    "excluded_from_project_evidence": false
+  }
+}

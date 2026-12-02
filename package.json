@@ -1,0 +1,14 @@
+{
+  "name": "cityscape-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "build:preview": "node scripts/build.mjs --preview",
+    "preview:license": "node scripts/build.mjs --preview && node scripts/serve.mjs --preview",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

@@ -1,0 +1,37 @@
+{
+  "brandName": "Cityscape",
+  "practiceName": "Cityscape Russia",
+  "practiceType": "Licensed Practice",
+  "regionName": "Russian Federation",
+  "regionCode": "RU",
+  "legalEntity": "ООО «Паритет»",
+  "licenseType": null,
+  "licenseStatus": "executed",
+  "licenseVerified": true,
+  "rightsHolder": null,
+  "globalBrandUrl": null,
+  "licenseRegistryUrl": null,
+  "licenseTerritory": null,
+  "licenseRegistration": null,
+  "locale": "ru-RU",
+  "siteUrl": "https://cityscape.pro",
+  "contacts": {"email":"hello@cityscape.pro", "address":"Санкт-Петербург, Наличная улица, 46к2"},
+  "legalDetails": {
+    "fullName": "Общество с ограниченной ответственностью «ПАРИТЕТ»",
+    "inn": "7811533620",
+    "kpp": "784301001",
+    "ogrn": "1127847552007",
+    "address": "Город Санкт-Петербург, вн.тер. г. Город Зеленогорск, пр-кт Ленина, дом 44, литера А, помещение 2-Н, офис 10",
+    "postalCode": null,
+    "email": "paritet@cityscape.pro",
+    "phone": "+79052197881",
+    "sro": null,
+    "director": "Зимин Лев Юрьевич"
+  },
+  "confirmation": {
+    "license": "Пользователь подтвердил в чате 02.12.2026: «Да, соглашение оформлено». Это подтверждение оформления, не проверка государственного реестра.",
+    "legalDetails": "Карточка ПАРИТЕТ_2026_Альфа (1).pdf, предоставлена пользователем 02.12.2026.",
+    "postalCode": "В шапке PDF указан 196006, в таблице 197720. Индекс не публикуется до уточнения.",
+    "contacts": "Публичный email и контактный адрес предоставлены пользователем 02.12.2026. Контактный адрес не является юридическим."
+  }
+}
