@@ -13,7 +13,18 @@ export function header(c, l, preview = false) {
 }
 export function footer(c, l, preview = false) {
   const t = translator(c,l), licensed = licenseAllowed(c,preview), prefix=l.language==='en'?'/en':'';
-  return `<footer class="footer"><a href="/" aria-label="${esc(c.practiceName)} — ${l.nav.home}">${logo(c,l,{variant:'legal',preview})}</a><div><p>The Science of Urban Perception</p><p>${esc(c.contacts.address)}</p><a href="mailto:${esc(c.contacts.email)}">${esc(c.contacts.email)}</a></div><a href="#main">${l.nav.top}</a><div class="footer-legal">${licensed ? `<h2>${esc(c.brandName)} ${esc(c.practiceType)} · ${esc(l.regionLabel)}</h2><p>${t(l.footerLicense)}</p>` : ''}<p>${t(l.footerEntity)}</p><nav aria-label="${l.legalTitle}"><a href="${prefix}/legal">${l.legalTitle}</a><a href="${prefix}/brand-license">${l.brandTitle}</a><a href="${prefix}/legal#details">${l.detailsTitle}</a><a href="${prefix}/privacy">${l.privacyTitle}</a></nav></div><span>© ${esc(c.practiceName)} 2026 · ${esc(c.legalEntity)}</span></footer>`;
+  return `<footer class="footer">
+    <div class="footer-identity">
+      <a href="/" aria-label="${esc(c.practiceName)} — ${l.nav.home}">${logo(c,l,{variant:'regional',preview})}</a>
+      <div class="footer-contact">
+        <p>The Science of Urban Perception</p>
+        <p>${esc(c.legalEntity)}</p>
+        <p>${esc(c.contacts.address)}</p>
+        <a href="mailto:${esc(c.contacts.email)}">${esc(c.contacts.email)}</a>
+      </div>
+    </div>
+    <a class="footer-top" href="#main">${l.nav.top}</a>
+    <div class="footer-legal">${licensed ? `<h2>${esc(c.brandName)} ${esc(c.practiceType)} · ${esc(l.regionLabel)}</h2><p>${t(l.footerLicense)}</p>` : ''}<p>${t(l.footerEntity)}</p><nav aria-label="${l.legalTitle}"><a href="${prefix}/legal">${l.legalTitle}</a><a href="${prefix}/brand-license">${l.brandTitle}</a><a href="${prefix}/legal#details">${l.detailsTitle}</a><a href="${prefix}/privacy">${l.privacyTitle}</a></nav></div><span>© ${esc(c.practiceName)} 2026 · ${esc(c.legalEntity)}</span></footer>`;
 }
 export function about(c,l,preview=false) {
   const t=translator(c,l), allowed=licenseAllowed(c,preview), texts=allowed?l.about:[l.unverifiedAbout];
